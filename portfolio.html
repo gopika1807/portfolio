@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Gopikashree K</title>
+  <style>
+    :root{
+      --accent:#1f618d;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --text:#0b1220;
+      --radius:12px;
+      --maxw:900px;
+      --pad:22px;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#ffffff);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:30px;
+      display:flex;
+      justify-content:center;
+      font-size:15px;
+      line-height:1.5;
+    }
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(16,24,40,0.08);
+      padding:24px;
+      overflow:hidden;
+    }
+    header{
+      display:flex;
+      gap:18px;
+      align-items:center;
+      border-bottom:1px solid #eee;
+      padding-bottom:16px;
+      margin-bottom:16px;
+    }
+    .avatar{
+      width:88px;
+      height:88px;
+      border-radius:50%;
+      /* background:linear-gradient(135deg,var(--accent),#6fb3d2); */
+      /* display:flex;
+      align-items:center; */
+      /* justify-content:center; */
+      color:white;
+      font-weight:700;
+      font-size:28px;
+      flex-shrink:0;
+      object-fit: cover;
+            border: 4px solid white;
+            margin-top: 10px;
+    }
+    h1{margin:0;font-size:22px}
+    .subtitle{color:var(--muted); margin-top:6px; font-size:13px}
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+    }
+    @media (max-width:880px){ .grid{grid-template-columns:1fr} }
+    .card{
+      background:#fcfdff;
+      border-radius:10px;
+      padding:var(--pad);
+      box-shadow:0 6px 18px rgba(16,24,40,0.04);
+    }
+    h2{margin:0 0 10px 0; color:var(--accent); font-size:16px}
+    .meta p{margin:6px 0; color:var(--muted); font-size:14px}
+    ul{margin:0;padding-left:18px}
+    .skills span{
+      display:inline-block;
+      background:#eef7ff;
+      color:var(--accent);
+      border-radius:999px;
+      padding:6px 10px;
+      margin:6px 6px 0 0;
+      font-size:13px;
+    }
+    .projects li, .achievements li{margin-bottom:8px}
+    .contact a{display:block;color:var(--accent); text-decoration:none; margin:6px 0}
+    .btn-row{display:flex; gap:10px; margin-top:12px; flex-wrap:wrap}
+    .btn{
+      background:var(--accent); color:white; border:none; padding:9px 12px;
+      border-radius:8px; cursor:pointer; font-weight:600;
+      box-shadow:0 6px 14px rgba(31,97,141,0.16);
+    }
+    .btn.ghost{background:transparent;color:var(--accent);box-shadow:none;border:1px solid #e6f0fb}
+    footer{margin-top:18px; text-align:center; color:var(--muted); font-size:13px}
+    /* print style for nicer pdf */
+    @media print{
+      body{padding:0}
+      .container{box-shadow:none;border-radius:0}
+      .btn-row, footer{display:none}
+      header{border-bottom:1px solid #ddd}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+    
+       <img src="images/gopika.jpg" alt="My Photo" class="avatar" height="600" width="400">
+      <div>
+        <h1>Gopika shree K</h1>
+        <div class="subtitle">* Frontend Developer * Intern at Arjava Technology * 2nd Year B.Sc. Computer Science</div>
+        <div style="margin-top:8px; color:var(--muted); font-size:13px">
+          Hope3 Foundation student — Nachiappa Swamigal Arts and Science College
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Left column -->
+      <div>
+        <section class="card" aria-labelledby="about">
+          <h2 id="about">About Me</h2>
+          <p>
+            I am a frontend developer currently interning at Arjava Technology. I am a Hope3 Foundation student and studying 2nd year B.Sc. Computer Science at Nachiappa Swamigal Arts and Science College.
+            I build interactive web and mobile apps using HTML and react. I enjoy creating user-friendly interfaces and learning new frontend technologies.
+          </p>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="skills">
+          <h2 id="skills">Skills</h2>
+          <div class="skills">
+            <span>C</span><span>C++</span><span>Database</span><span>HTML</span><span>Java script</span><span>React</span>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="projects">
+          <h2 id="projects">Projects</h2>
+          <ul class="projects">
+            <li><strong>Quiz App</strong> — Mobile quiz applications built with react (question storage, scoring, timers).</li>
+            <li><strong>Tic Tac Toe</strong> — Interactive game with win/draw detection and AI opponent.</li>
+            <li><strong>Connect3 & Connect4</strong> — Board games implementation using game logic and animations.</li>
+            <li><strong>Admission Form (REACT)</strong> — Responsive web form for student admissions.</li>
+            <li><strong>Personal Portfolio</strong> — This page (HTML/CSS) and other demo portfolio projects.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="education">
+          <h2 id="education">Education</h2>
+          <p>2nd Year — B.Sc. Computer Science<br>Nachiappa Swamigal Arts and Science College</p>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="achieve">
+          <h2 id="achieve">Achievements & Activities</h2>
+          <ul class="achievements">
+            <li>Certified volley ball player — District, Zonal & State levels</li>
+            <li>Participant — RJ competitions</li>
+            <li>Participant —anchoring competitions</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Right column -->
+      <aside>
+        <div class="card" aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <div class="meta">
+            <p><strong>Phone:</strong>9597381807</p>
+            <p><strong>Instagram:</strong> <a href="https://instagram.com/kgopx" target="blank" rel="noopener">_kgopx</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/Gopi_Gopika" target="_blank" rel="noopener">Gopika</a></p>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" onclick="window.print()">Download PDF</button>
+            <button class="btn ghost" onclick="window.location.href='#projects'">View Projects</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px" aria-labelledby="summary">
+          <h2 id="summary">Summary</h2>
+          <p style="color:var(--muted)">Frontend developer focused on creating accessible and responsive interfaces. Experienced in Flutter for mobile apps and HTML for web. Strong fundamentals in C/C++ and databases.</p>
+        </div>
+
+        <div class="card" style="margin-top:14px" aria-labelledby="more">
+          <h2 id="more">More</h2>
+          <p style="color:var(--muted)">Want this portfolio as a downloadable PDF with custom layout or to add a profile photo? Tell me the preferred style (minimal / colorful) and I can update it.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      Designed by Gopikashree K — Frontend Developer Intern
+    </footer>
+  </div>
+
+  <script>
+    // optional: small improvement to open printable page in a new tab for mobile browsers
+    const printBtn = document.querySelector('button.btn');
+    // nothing needed — window.print() is enough
+  </script>
+</body>
+</html>
